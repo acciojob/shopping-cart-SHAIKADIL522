@@ -1,16 +1,34 @@
 <!DOCTYPE html>
-
-<html>
-
+<html lang="en">
 <head>
-	<link rel="stylesheet" href="./styles.css">
+  <meta charset="UTF-8">
+  <title>Shopping Cart</title>
+  <link rel="stylesheet" href="./styles.css">
 </head>
-
 <body>
-	<!-- the entire body must be written by student -->
-    <script type="text/javascript" src="./script.js">
-</script>
+  <main>
+    <div role="form" aria-label="Add item">
+      <input type="text" id="item-name-input" role="textbox"
+             aria-label="Item name" placeholder="Item name">
+      <input type="number" id="item-price-input" role="spinbutton"
+             aria-label="Item price" placeholder="Price" min="0" step="any">
+      <button type="button" id="add" role="button">Add</button>
+    </div>
 
+    <table id="cart" role="table" aria-label="Shopping list">
+      <thead>
+        <tr role="row">
+          <th id="item" role="columnheader" scope="col">Item</th>
+          <th id="price" role="columnheader" scope="col">Price</th>
+        </tr>
+      </thead>
+      <tbody id="cart-body"></tbody>
+    </table>
+
+    <span>Grand Total:</span>
+    <h3 id="total" role="heading" aria-level="3" aria-live="polite">0</h3>
+  </main>
+
+  <script type="text/javascript" src="./script.js"></script>
 </body>
-
 </html>
